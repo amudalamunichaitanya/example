@@ -11,7 +11,7 @@
 /* Subtitle styling */
 .subtitle {
   font-size: 1.2rem;
-  color:#333;
+  color: #333;
   margin-top: 10px;
   animation: fadeIn 2s ease-in;
 }
@@ -28,17 +28,40 @@
   animation: typing 3s steps(30) forwards, blink 0.7s step-end infinite;
 }
 
+/* NEW Highlight card */
+.highlight-card {
+  margin-top: 25px;
+  padding: 12px 24px;
+  background: #e8f1ff;
+  color: #1f3a56;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 2.5s ease-in;
+}
+
 /* Keyframes */
 @keyframes typing {
-  from { width: 0; }
-  to { width: 100%; }
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
 }
 
 @keyframes blink {
-  50% { border-color: transparent; }
+  50% {
+    border-color: transparent;
+  }
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
